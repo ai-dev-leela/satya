@@ -1,0 +1,8 @@
+{
+  "name": "The Lost & Found Detective",
+  "description": "Campus lost and found platform with perceptual image matching, multi-agent reasoning timeline, and ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
